@@ -1,0 +1,15 @@
+{
+  "name": "Alex Neiro AI",
+  "short_name": "Alex Neiro",
+  "start_url": "index.html",
+  "display": "standalone",
+  "background_color": "#0b0b0e",
+  "theme_color": "#00f2ff",
+  "icons": [
+    {
+      "src": "https://i.postimg.cc/3wKYWN3j/Se-Tka-Foto.jpg",
+      "sizes": "512x512",
+      "type": "image/jpg"
+    }
+  ]
+}
